@@ -57,11 +57,11 @@ In the enquiries workspace you got:
 
 **[Linglee - Languages learning platform by Aga Ciurysek](https://dribbble.com/shots/7052720-Linglee-Languages-learning-platform/attachments/53324?mode=media)**
 
-[./img/Untitled.png](./img/Untitled.png)
+[[./img/Untitled.png]]
 
 **[Form Screen Accounting Appointment by Semas](https://dribbble.com/shots/8045347-Form-Screen-Accounting-Appointment)**
 
-[./img/Untitled%201.png](./img/Untitled%201.png)
+[[./img/Untitled%201.png]]
 
 **Note** the checkboxes on the most left phone.
 
@@ -91,28 +91,28 @@ I hadn't had the time to finish them. So some of the sketches are a little bit s
 
 </summary>
 
-[./img/sketch-dashoard.JPG](./img/sketch-dashoard.JPG)
+[[./img/sketch-dashoard.JPG]]
 
-[./img/ringo-dashboard.jpg](./img/ringo-dashboard.jpg)</details>
+[[./img/ringo-dashboard.jpg]]</details>
 
 <details>
 <summary>
 
 **Search**</summary>
 
-[./img/sketch-search.JPG](./img/sketch-search.JPG)
+[[./img/sketch-search.JPG]]
 
-[./img/ringo-search-home.jpg](./img/ringo-search-home.jpg)
+[[./img/ringo-search-home.jpg]]
 
-[./img/ringo-search-filter.jpg](./img/ringo-search-filter.jpg)
+[[./img/ringo-search-filter.jpg]]
 
   </details>
 <details><summary>
 
 **Search results**</summary>
 
-[./img/sketch-results.JPG](./img/sketch-results.JPG)
+[[./img/sketch-results.JPG]]
 
-[./img/ringo-search-results.jpg](./img/ringo-search-results.jpg)
+[[./img/ringo-search-results.jpg]]
 
-  </details>
+</details>
