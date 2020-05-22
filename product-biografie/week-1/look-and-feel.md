@@ -61,7 +61,7 @@ In the enquiries workspace you got:
 
 **[Form Screen Accounting Appointment by Semas](https://dribbble.com/shots/8045347-Form-Screen-Accounting-Appointment)**
 
-[[/img/Untitled%201.png]]
+[[/img/Untitled-1.png]]
 
 **Note** the checkboxes on the most left phone.
 
