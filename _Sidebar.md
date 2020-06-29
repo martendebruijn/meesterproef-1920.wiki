@@ -25,6 +25,8 @@
 ## Week 4
 
 - [Introduction 4](https://github.com/martendebruijn/meesterproef-1920/wiki/week-4)
+- [Design](https://github.com/martendebruijn/meesterproef-1920/wiki/alternative-layout)
+- [Genres](https://github.com/martendebruijn/meesterproef-1920/wiki/genres)
 
 ## Week 5
 
