@@ -8,19 +8,5 @@ This week I've been busy with making the filters.
 
 - [Filters](https://github.com/martendebruijn/meesterproef-1920/wiki/filters)
 - [Milestone-2](https://github.com/martendebruijn/meesterproef-1920/wiki/milestone-2)
-
-* gulp
-* input tests
-
-WEEK 4
-
-- genres
-- submenu
-- alternative layout
-- styling
-
-WEEK 5
-
-- filter video drawers
-- sw, pwa
-- filter chips
+- [Input support types](https://github.com/martendebruijn/meesterproef-1920/wiki/input-support)
+- [Performance with gulp](https://github.com/martendebruijn/meesterproef-1920/wiki/gulp)

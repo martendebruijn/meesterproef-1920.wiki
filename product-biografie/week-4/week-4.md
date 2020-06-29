@@ -1,5 +1,12 @@
 # week 4
 
+WEEK 4
+
+- genres
+- submenu
+- alternative layout
+- styling
+
 <img src="https://user-images.githubusercontent.com/47485018/85269043-a0cb3000-b477-11ea-9428-dfb103524c75.png">
 <img src="https://user-images.githubusercontent.com/47485018/85277085-1dafd700-b483-11ea-8047-7d798aa8f4c8.png">
 <img src="https://user-images.githubusercontent.com/47485018/85277223-5354c000-b483-11ea-8043-ef5613d36c7e.png">

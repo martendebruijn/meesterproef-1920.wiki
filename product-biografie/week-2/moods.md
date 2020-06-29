@@ -180,9 +180,9 @@ Ie the audio features for a track are:
 
 ```jsx
 {
-	"danceability" : 0.735,
-  "energy" : 0.578,
-  "valence" : 0.624
+    "danceability" : 0.735,
+    "energy" : 0.578,
+    "valence" : 0.624
 }
 ```
 
