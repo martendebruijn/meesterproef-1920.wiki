@@ -16,7 +16,7 @@ At first I used the checkbox hack for opening and closing different groups of fi
 
 ## Details
 
-To prevent this I used the `<details>` tag. Really easy way to make dropdowns and you can style everything (except for animating the arrow). This however doesn't mean you can't have an animated arrow, but you have do a couple tricks:
+To prevent this I used the `<details>` tag. A really easy way to make dropdowns and you can style everything (except for animating the arrow). This however doesn't mean you can't have an animated arrow, but you have to do a couple tricks:
 
 1. First you have to hide the default arrow:
 
@@ -154,7 +154,7 @@ function display(item) {
     item.classList.toggle('d-none');
   }
 }
-// toggle display none all filters and all labels
+// toggle display none filter and its label
 function toggleFilter(i) {
   allFilters[i].item.classList.toggle('d-none');
   labels[i].classList.toggle('d-none');

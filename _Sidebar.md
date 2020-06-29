@@ -18,6 +18,14 @@
 
 ## Week 3
 
+- [Introduction 3](https://github.com/martendebruijn/meesterproef-1920/wiki/week-3)
+- [Filters](https://github.com/martendebruijn/meesterproef-1920/wiki/filters)
+- [Milestone-2](https://github.com/martendebruijn/meesterproef-1920/wiki/milestone-2)
+
 ## Week 4
 
+- [Introduction 4](https://github.com/martendebruijn/meesterproef-1920/wiki/week-4)
+
 ## Week 5
+
+- [Introduction 5](https://github.com/martendebruijn/meesterproef-1920/wiki/week-5)
