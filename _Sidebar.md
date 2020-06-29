@@ -21,6 +21,8 @@
 - [Introduction 3](https://github.com/martendebruijn/meesterproef-1920/wiki/week-3)
 - [Filters](https://github.com/martendebruijn/meesterproef-1920/wiki/filters)
 - [Milestone-2](https://github.com/martendebruijn/meesterproef-1920/wiki/milestone-2)
+- [Input support types](https://github.com/martendebruijn/meesterproef-1920/wiki/input-support)
+- [Performance with gulp](https://github.com/martendebruijn/meesterproef-1920/wiki/gulp)
 
 ## Week 4
 
@@ -33,3 +35,7 @@
 
 - [Introduction 5](https://github.com/martendebruijn/meesterproef-1920/wiki/week-5)
 - [Final result](https://github.com/martendebruijn/meesterproef-1920/wiki/final-result)
+
+# Reflectie
+
+- [Reflectie](https://github.com/martendebruijn/meesterproef-1920/wiki/reflectie)
