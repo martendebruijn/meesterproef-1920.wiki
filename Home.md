@@ -44,5 +44,5 @@ On this page you will find the product biografie and my reflection for the meest
     - [Introduction 5](https://github.com/martendebruijn/meesterproef-1920/wiki/week-5)
     - [Final result](https://github.com/martendebruijn/meesterproef-1920/wiki/final-result)
 
-  - Reflectie
-    - [Reflectie](https://github.com/martendebruijn/meesterproef-1920/wiki/reflectie)
+- Reflectie
+  - [Reflectie](https://github.com/martendebruijn/meesterproef-1920/wiki/reflectie)
