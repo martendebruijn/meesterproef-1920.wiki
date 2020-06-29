@@ -25,6 +25,12 @@ Some have no support at all, some have only the hash marks, and some have only t
 
 <img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/70a9af54-7ed5-443e-b3b5-bcc2456d8789/Schermafbeelding_2020-06-09_om_11.16.35.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200629%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200629T082637Z&X-Amz-Expires=86400&X-Amz-Signature=c3c5a603c2be9d761ba0c99edcecc395f844fe572d98a911d91d4b01c378605d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Schermafbeelding_2020-06-09_om_11.16.35.png%22">
 
+### :focus-within
+
+Personally I thought that the CSS selector `:focus-within` was perfect for the `<details>`. In theory we could give the user feedback in which filter group he has focus. However, it didn't work as aspected.
+
+Click here to see why -> [![](http://img.youtube.com/vi/esQ1-8J5qDM/0.jpg)](https://www.youtube.com/watch?v=esQ1-8J5qDM)
+
 ### End result
 
 Below the end result. (Later I replaced the range inputs to a circular range)

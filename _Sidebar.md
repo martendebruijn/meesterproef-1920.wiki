@@ -26,8 +26,10 @@
 
 - [Introduction 4](https://github.com/martendebruijn/meesterproef-1920/wiki/week-4)
 - [Design](https://github.com/martendebruijn/meesterproef-1920/wiki/alternative-layout)
+- [Alternative layout](https://github.com/martendebruijn/meesterproef-1920/wiki/alt-layout)
 - [Genres](https://github.com/martendebruijn/meesterproef-1920/wiki/genres)
 
 ## Week 5
 
 - [Introduction 5](https://github.com/martendebruijn/meesterproef-1920/wiki/week-5)
+- [Final result](https://github.com/martendebruijn/meesterproef-1920/wiki/final-result)

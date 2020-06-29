@@ -1,1 +1,1 @@
-this is the footer
+Meesterproef CMD HvA - Ringo.Pro - Product Biografie - Marten de Bruijn
