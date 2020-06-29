@@ -142,3 +142,13 @@ Aan de hand van de vak-rubrics reflecteer ik op het gemaakte werk en gedane proc
 #### Mag beter:
 
 Real Time Web is er niet echt in voor gekomen omdat Ringo.pro niet het type applicatie is die RTW nodig heeft.
+
+## Conclusie
+
+- prioriteiten stellen:
+  - er is altijd wel iets anders te doen of iets om te optimaliseren
+  - dat code niet is opgesplits in modules -> oke
+  - gebruik van !important -> niet oke -> resulteert alleen maar in meer gebruik van !important
+- meer (durven) uitspreken naar de (onwetende) klant
+- meer terugkoppelen
+- brede kennis
