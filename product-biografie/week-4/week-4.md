@@ -10,6 +10,6 @@
 
 <img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/890eaa2f-437c-468b-8187-339d8fa24338/Schermafbeelding_2020-06-09_om_15.27.39.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200629%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200629T082706Z&X-Amz-Expires=86400&X-Amz-Signature=a92222c30ae2532eea7bc571ad0ec0432a92c07b88a8820912ddf3b958d1a123&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Schermafbeelding_2020-06-09_om_15.27.39.png%22">
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/5b7LuSjHapk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![](http://img.youtube.com/vi/5b7LuSjHapk/0.jpg)](http://www.youtube.com/watch?v=5b7LuSjHapk)
 
 <img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/ed48d4e5-d5d9-4b46-bded-89140142d316/Schermafbeelding_2020-06-11_om_13.26.03.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200629%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200629T083004Z&X-Amz-Expires=86400&X-Amz-Signature=1cc2e1a3b6374a98a3a8472df0832b0b4455b616eaa68f19098680acd256aa96&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Schermafbeelding_2020-06-11_om_13.26.03.png%22">
