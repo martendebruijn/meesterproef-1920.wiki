@@ -188,47 +188,55 @@ Ie the audio features for a track are:
 
 This would mean, according to the table:
 
-`Danceability`: `2/3 - 5/6`
-
-`Energy`: `1/3 - 2/3`
-
-`Valence`: `1/3 - 2/3`
+| Property     | Value       |
+| ------------ | ----------- |
+| Danceability | `2/3 - 5/6` |
+| Energy       | `1/3 - 2/3` |
+| Valence      | `1/3 - 2/3` |
 
 Which means:
 
-`Danceability`:
+**Danceability**:
 
-1. happy `100%`
-2. energetic `80%`
-3. relaxing/calm `60%`
-4. sad/tense `40%`
-5. dark `20%`
+| Nr. | Mood          | %   |
+| --- | ------------- | --- |
+| 1   | Happy         | 100 |
+| 2   | Energetic     | 80  |
+| 3   | Relaxing/calm | 60  |
+| 4   | Sad/tense     | 40  |
+| 5   | Dark          | 20  |
 
-`Energy`:
+**Energy**:
 
-1. sad/tense `100%`
-2. dark `80%`
-3. happy `60%`
-4. relaxing/calm `40%`
-5. energetic `20%`
+| Nr. | Mood          | %   |
+| --- | ------------- | --- |
+| 1   | Sad/tense     | 100 |
+| 2   | Dark          | 80  |
+| 3   | Happy         | 60  |
+| 4   | Relaxing/calm | 40  |
+| 5   | Energetic     | 20  |
 
-`Valence`:
+**Valence**:
 
-1. relaxing/calm `100%`
-2. sad/tense `80%`
-3. energetic `60%`
-4. dark `40%`
-5. happy `20%`
+| Nr. | Mood          | %   |
+| --- | ------------- | --- |
+| 1   | Relaxing/calm | 100 |
+| 2   | Sad/tense     | 80  |
+| 3   | Energetic     | 60  |
+| 4   | Dark          | 40  |
+| 5   | Happy         | 20  |
 
 If we sum all these percentage up we get:
 
-`Total`:
+**Total**:
 
-1. sad/tense `220%`
-2. relaxing/calm `200%`
-3. happy `180%`
-4. energetic `160%`
-5. dark `140%`
+| Nr. | Mood          | %   |
+| --- | ------------- | --- |
+| 1   | Sad/tense     | 220 |
+| 2   | Relaxing/calm | 200 |
+| 3   | Happy         | 180 |
+| 4   | Energetic     | 160 |
+| 5   | Dark          | 140 |
 
 This would mean that the track is probably a **sad/tense** track.
 
