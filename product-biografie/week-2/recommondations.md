@@ -8,6 +8,10 @@
 
 When a user search for something the application does a request for both `tracks` and `artists`. The recommendations are based on some of the audio features the track has. First we have to do another request to get the audio features. Currently the code only supports recommendations based on one track. This is because if we were be doing the recommendations on all the tracks the application would make too many request in a short time period for the Spotify API to handle and it will be prompted with an too many request error.
 
+<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a5247433-4047-4635-b9c8-a088fa00328a/Schermafbeelding_2020-05-29_om_13.52.01.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200629%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200629T081311Z&X-Amz-Expires=86400&X-Amz-Signature=28f02dbcee74d1c8e0f52e5388233bd1a2f27b71036b96d668a3f44309eec3cd&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Schermafbeelding_2020-05-29_om_13.52.01.png%22">
+
+First look of the recommendations section.
+
 ### Initial search
 
 ```jsx
