@@ -1,5 +1,7 @@
 # Input support
 
+With the code below you can check which input types are supported by the browser. This code is from Peter Paul Koch. Eventually we didn't end up using this code.
+
 ```js
 /* Source: https://quirksmode.org/html5/inputs/tests/inputs_js.html */
 function supportsType(input) {
